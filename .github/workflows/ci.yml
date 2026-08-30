@@ -32,6 +32,8 @@ jobs:
       # 4. Gradle 의존성 캐싱 및 빌드/테스트 수행
       - name: Setup Gradle & Run Build
         uses: gradle/actions/setup-gradle@v4
-        with:
-          arguments: check
+
+      # 5. Gradle 빌드 및 테스트 실행
+      - name: Run Build and Test
+        run: ./gradlew check
 
